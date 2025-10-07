@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores CSS</title>
+    <style>
+        /*Selector desendente: header p
+          Selectpr hijo: header > p*/
+       header >p{
+            color: seagreen;
+        }
+        /* Selector adyacente: div + p
+         Selector adyacente general: div ~ p*/
+         div + p {
+            background-color: blue;
+         }
+         div ~ p {
+            font-weight: bold;
+         }
+         main, footer {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+         }
+         div.bg-cyan {background-color: cyan;}
+         div#div4 {background-color: violet;}
+         button {
+            border: none;
+            width: 200px;
+            background-color: black;
+            color: white;
+            padding: 20px
+         }
+         button:hover {
+            background-color: white;
+            color: #000;
+         }
+         div:hover{
+            border: 1px solid black
+         }
+    </style>
+</head>
+<body>
+    <header>
+            <p>Párrafo</p>
+        <div>
+            <p>Párrafo</p>
+        </div>
+        <p>hijo y vecino</p>
+        <p>hijo y vecino general</p>
+    </header>
+    <main>
+        <p class="bg-cyan">Estoy en el main</p>
+        <div>Div 1</div>
+        <div class="bg-cyan">Div 2</div>
+        <div class="bg-cyan">Div 3</div>
+        <div class="bg-cyan" id="div4">Div 4</div>
+    </main>
+    <footer>
+            <p>Estoy en el footer</p>
+            <button>Click me</button>
+
+    </footer>
+</body>
+</html>
